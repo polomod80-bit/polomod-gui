@@ -1,6 +1,6 @@
-scratch-gui modified for use in [TurboWarp](https://turbowarp.org/) then for [CattyMod](https://cattymod.app/) and then for [TartarusMod](https://TartarusMod.github.io/scratch-gui/)!
+scratch-gui modified for use in [TurboWarp](https://turbowarp.org/) then for [CattyMod](https://cattymod.app/)then for [TartarusMod](https://TartarusMod.github.io/scratch-gui/)!
 
-CashMod Was previously known as Scratch Community Edition Reborn. 
+CashMod Was previously known as Scratch Community Edition Reborn.  
 
 ## Setup
 
